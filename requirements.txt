@@ -1,0 +1,10 @@
+django
+djangorestframework
+django-cors-headers
+psycopg2
+cryptography
+scrypt
+Pillow
+python-dateutil
+channels
+djangochannelsrestframework

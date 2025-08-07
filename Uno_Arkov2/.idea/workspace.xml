@@ -1,0 +1,225 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="c4fa0cf4-8ba5-4ee8-a5b8-b6c443289b5b" name="Changes" comment="TANGINA">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ARKOI/settings.py" beforeDir="false" afterPath="$PROJECT_DIR$/ARKOI/settings.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ARKOI/urls.py" beforeDir="false" afterPath="$PROJECT_DIR$/ARKOI/urls.py" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="DjangoConsoleOptions" custom-start-script="import sys; print('Python %s on %s' % (sys.version, sys.platform))&#10;import django; print('Django %s' % django.get_version())&#10;sys.path.extend([WORKING_DIR_AND_PYTHON_PATHS])&#10;if 'setup' in dir(django): django.setup()&#10;import django_manage_shell; django_manage_shell.run(PROJECT_ROOT)">
+    <option name="myCustomStartScript" value="import sys; print('Python %s on %s' % (sys.version, sys.platform))&#10;import django; print('Django %s' % django.get_version())&#10;sys.path.extend([WORKING_DIR_AND_PYTHON_PATHS])&#10;if 'setup' in dir(django): django.setup()&#10;import django_manage_shell; django_manage_shell.run(PROJECT_ROOT)" />
+  </component>
+  <component name="DjangoStructureOptions">
+    <option name="groupVisibilityStates">
+      <map>
+        <entry key="ADMIN" value="false" />
+        <entry key="MODEL" value="true" />
+        <entry key="VIEW" value="true" />
+      </map>
+    </option>
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;Bastilicious&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">
+    <option name="selectedUrlAndAccountId">
+      <UrlAndAccount>
+        <option name="accountId" value="5e771784-ddbf-4062-983a-f7a53106acc5" />
+        <option name="url" value="https://github.com/Bastilicious/Arko_Uno.git" />
+      </UrlAndAccount>
+    </option>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 4
+}</component>
+  <component name="ProjectId" id="2flwG4l2AF9w5HXJRDRnjsUAFA6" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ASKED_ADD_EXTERNAL_FILES&quot;: &quot;true&quot;,
+    &quot;ASKED_SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;Django Server.123333.executor&quot;: &quot;Run&quot;,
+    &quot;Python.settings.executor&quot;: &quot;Run&quot;,
+    &quot;Python.views.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.OpenDjangoStructureViewOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.pycharm.django.structure.promotion.once.per.project&quot;: &quot;true&quot;,
+    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;last_opened_file_path&quot;: &quot;S:/This PC/Documents/GitHub/HEIL-ALLEN/Uno_Arkov2/ARKOI/settings.py&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;com.jetbrains.django.DjangoModulesConfigurable&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="S:\This PC\Documents\GitHub\HEIL-ALLEN\Uno_Arkov2\Users" />
+      <recent name="S:\This PC\Documents\GitHub\HEIL-ALLEN\Uno_Arkov2\ARKOI\Users" />
+      <recent name="S:\This PC\Documents\GitHub\HEIL-ALLEN\Uno_Arkov2\ARKOI" />
+      <recent name="S:\This PC\Documents\GitHub\HEIL-ALLEN\Uno_Arkov2" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="S:\This PC\Documents\GitHub\HEIL-ALLEN\Uno_Arkov2\Users\templates" />
+      <recent name="S:\This PC\Documents\GitHub\HEIL-ALLEN\Uno_Arkov2\Users" />
+      <recent name="S:\This PC\Documents\GitHub\HEIL-ALLEN\Uno_Arkov2" />
+      <recent name="S:\This PC\Documents\GitHub\HEIL-ALLEN\Uno_Arkov2\ARKOI\ARKOI" />
+      <recent name="S:\This PC\Documents\GitHub\HEIL-ALLEN\Uno_Arkov2\ARKOI" />
+    </key>
+  </component>
+  <component name="RunManager">
+    <configuration name="123333" type="Python.DjangoServer" factoryName="Django server">
+      <module name="Uno_Arkov2" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+        <env name="DJANGO_SETTINGS_MODULE" value="ARKOI.settings" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="SDK_NAME" value="Python 3.12 (Uno_Arkov2)" />
+      <option name="WORKING_DIRECTORY" value="S:\This PC\Documents\GitHub\HEIL-ALLEN\Uno_Arkov2" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="launchJavascriptDebuger" value="false" />
+      <option name="port" value="8000" />
+      <option name="host" value="192.168.1.5" />
+      <option name="additionalOptions" value="" />
+      <option name="browserUrl" value="" />
+      <option name="runTestServer" value="false" />
+      <option name="runNoReload" value="false" />
+      <option name="useCustomRunCommand" value="false" />
+      <option name="customRunCommand" value="" />
+      <method v="2" />
+    </configuration>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-09665e90c3a7-b11f5e8da5ad-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-233.15026.15" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="c4fa0cf4-8ba5-4ee8-a5b8-b6c443289b5b" name="Changes" comment="" />
+      <created>1714388873186</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1714388873186</updated>
+      <workItem from="1714388877478" duration="15739000" />
+      <workItem from="1714441808527" duration="19115000" />
+      <workItem from="1714525251129" duration="22688000" />
+      <workItem from="1714610754469" duration="28798000" />
+      <workItem from="1714700078511" duration="15774000" />
+      <workItem from="1714800063168" duration="26747000" />
+      <workItem from="1714875609746" duration="13000" />
+      <workItem from="1714877092524" duration="594000" />
+      <workItem from="1714898679128" duration="9464000" />
+      <workItem from="1714962551721" duration="11739000" />
+      <workItem from="1714992418245" duration="2567000" />
+      <workItem from="1715082739901" duration="606000" />
+      <workItem from="1715175759879" duration="7664000" />
+      <workItem from="1715214677670" duration="24096000" />
+      <workItem from="1715300953137" duration="8866000" />
+      <workItem from="1715326473109" duration="1517000" />
+      <workItem from="1715332750518" duration="2677000" />
+      <workItem from="1715335855921" duration="12426000" />
+      <workItem from="1715387503042" duration="5290000" />
+      <workItem from="1715398232453" duration="9487000" />
+      <workItem from="1715512866755" duration="2845000" />
+      <workItem from="1715592781148" duration="3482000" />
+      <workItem from="1715696609448" duration="1136000" />
+      <workItem from="1715740065586" duration="26967000" />
+      <workItem from="1715820127797" duration="3077000" />
+      <workItem from="1715851892157" duration="4769000" />
+      <workItem from="1715952684675" duration="10666000" />
+      <workItem from="1715982975743" duration="2950000" />
+      <workItem from="1716042515171" duration="642000" />
+      <workItem from="1716105282494" duration="1262000" />
+      <workItem from="1716345228498" duration="1194000" />
+      <workItem from="1716429577204" duration="2602000" />
+      <workItem from="1716524865814" duration="11218000" />
+      <workItem from="1716703245793" duration="2588000" />
+      <workItem from="1717057819313" duration="1449000" />
+      <workItem from="1717641272993" duration="487000" />
+      <workItem from="1718933570304" duration="683000" />
+    </task>
+    <task id="LOCAL-00001" summary="TANGINA">
+      <option name="closed" value="true" />
+      <created>1715974054694</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1715974054694</updated>
+    </task>
+    <task id="LOCAL-00002" summary="TANGINA">
+      <option name="closed" value="true" />
+      <created>1716600377629</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1716600377629</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <option name="ADD_EXTERNAL_FILES_SILENTLY" value="true" />
+    <MESSAGE value="TANGINA" />
+    <option name="LAST_COMMIT_MESSAGE" value="TANGINA" />
+  </component>
+  <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/Uno_Arkov2$settings.coverage" NAME="settings Coverage Results" MODIFIED="1714402287793" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/ARKOI" />
+    <SUITE FILE_PATH="coverage/Uno_Arkov2$views.coverage" NAME="views Coverage Results" MODIFIED="1714404846456" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Users" />
+  </component>
+</project>
